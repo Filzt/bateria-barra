@@ -1,0 +1,8 @@
+# binário vai na página de Releases, não no git
+*.exe
+# arquivos locais de cada máquina (podem conter endereços Bluetooth e histórico pessoal)
+config.ini
+historico.csv
+log.txt
+diag.txt
+sniff.txt
